@@ -21,6 +21,6 @@ def qr(last_name, first_name, id_number, year, filename="qr_code.png"):
     img.save(filename, "PNG")
     
 #name dito tas run
-qr("Talay", "Joshua", "25-06443", "1st Year", "aaaaa5.png")
+qr("last_name", "first_name", "id_num", "year_level", "file_name.png")
 
 
